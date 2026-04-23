@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DSA Lab End-Term Prep | GLA University 2025-26</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">DSA <span>Lab</span> Prep</div>
+  <div class="header-right">
+    <span>GLA University · 2025-26</span>
+    <span class="badge">END TERM</span>
+  </div>
+</header>
+
+<div class="nav-tabs">
+  <button class="tab-btn active" data-tab="home">🏠 Home</button>
+  <button class="tab-btn" data-tab="array">📦 Arrays</button>
+  <button class="tab-btn" data-tab="string">🔤 Strings</button>
+  <button class="tab-btn" data-tab="linkedlist">🔗 Linked List</button>
+  <button class="tab-btn" data-tab="stack">📚 Stack &amp; Queue</button>
+  <button class="tab-btn" data-tab="tree">🌳 Trees</button>
+  <button class="tab-btn" data-tab="quiz">🧠 Quiz</button>
+  <button class="tab-btn" data-tab="cheatsheet">📋 Cheatsheet</button>
+</div>
+
+<main>
+
+<!-- ========== HOME ========== -->
+<div id="tab-home" class="tab-content active">
+  <div class="hero">
+    <div class="topic-num">DSA LAB END TERM · EVEN SEM 2025-26</div>
+    <h1>Master Every <em>Topic</em>,<br>Ace the Lab Exam.</h1>
+    <p>Complete prep guide covering all 5 syllabus topics: Arrays, Strings, Linked List, Stack &amp; Queue, and Trees — with Java code, dry-run traces, and quizzes.</p>
+    <div class="hero-tags">
+      <span class="tag">120 Min Exam</span>
+      <span class="tag">50 MCQ + 3 Coding</span>
+      <span class="tag">2 Easy + 1 Medium</span>
+      <span class="tag">Language: Java</span>
+      <span class="tag">BYOD Mode</span>
+    </div>
+  </div>
+
+  <!-- Progress Checklist -->
+  <div class="concept-block" style="margin-bottom:1.5rem">
+    <h2><span class="icon">✅</span>Your Readiness Tracker</h2>
+    <div class="progress-bar-wrap"><div class="progress-bar" id="checklist-bar" style="width:0%"></div></div>
+    <p style="font-size:0.8rem;color:var(--muted);margin:6px 0 1rem" id="checklist-label">0/0 topics ready</p>
+    <ul class="checklist">
+      <li><input type="checkbox" id="chk1"><label for="chk1">Array — Traversal, Searching, Sorting, Sliding Window</label></li>
+      <li><input type="checkbox" id="chk2"><label for="chk2">String — Reverse, Palindrome, Vowels, Anagram</label></li>
+      <li><input type="checkbox" id="chk3"><label for="chk3">Linked List — Insert/Delete at Begin/End, Count Nodes</label></li>
+      <li><input type="checkbox" id="chk4"><label for="chk4">Stack — Valid Parentheses, NGE, Postfix Evaluation</label></li>
+      <li><input type="checkbox" id="chk5"><label for="chk5">Queue — Circular Queue, Deque Operations</label></li>
+      <li><input type="checkbox" id="chk6"><label for="chk6">Tree — Preorder, Inorder, Postorder, Height, BST</label></li>
+      <li><input type="checkbox" id="chk7"><label for="chk7">Done full MCQ quiz (&gt; 40/50 correct)</label></li>
+    </ul>
+  </div>
+
+  <div class="topics-grid">
+    <div class="topic-card" onclick="showTab('array')">
+      <div class="topic-num">TOPIC 01</div>
+      <span class="difficulty diff-easy">EASY–MED</span>
+      <h3>📦 Arrays</h3>
+      <p>Traversal, Insertion, Deletion, Linear &amp; Binary Search, Bubble &amp; Selection Sort, Sliding Window.</p>
+    </div>
+    <div class="topic-card" onclick="showTab('string')">
+      <div class="topic-num">TOPIC 02</div>
+      <span class="difficulty diff-easy">EASY</span>
+      <h3>🔤 Strings</h3>
+      <p>String &amp; character functions, traversal, palindrome, anagram, reverse, vowels.</p>
+    </div>
+    <div class="topic-card" onclick="showTab('linkedlist')">
+      <div class="topic-num">TOPIC 03</div>
+      <span class="difficulty diff-med">MEDIUM</span>
+      <h3>🔗 Linked List</h3>
+      <p>Singly, Doubly, Circular LL — insert at beginning/end, delete first/last, count nodes.</p>
+    </div>
+    <div class="topic-card" onclick="showTab('stack')">
+      <div class="topic-num">TOPIC 04</div>
+      <span class="difficulty diff-med">MEDIUM</span>
+      <h3>📚 Stack &amp; Queue</h3>
+      <p>Push/Pop/Peek, Infix→Postfix, Postfix eval, Enqueue/Dequeue, Circular Queue, Deque.</p>
+    </div>
+    <div class="topic-card" onclick="showTab('tree')">
+      <div class="topic-num">TOPIC 05</div>
+      <span class="difficulty diff-med">MEDIUM</span>
+      <h3>🌳 Trees</h3>
+      <p>Binary Tree, BST, Preorder/Inorder/Postorder, Height, Count Nodes, Same Tree.</p>
+    </div>
+    <div class="topic-card" onclick="showTab('quiz')">
+      <div class="topic-num">PRACTICE</div>
+      <span class="difficulty diff-hard">MCQ + CODE</span>
+      <h3>🧠 Quiz</h3>
+      <p>Topic-wise MCQs covering all 5 units. Instant feedback and explanations.</p>
+    </div>
+  </div>
+
+  <div class="concept-block">
+    <h2><span class="icon">📌</span>Exam Pattern Reminder</h2>
+    <div class="pattern-grid">
+      <div class="pattern-card"><h4>50 MCQs</h4><p>Covers all 5 topics. Each question tests concept, code output, or complexity. Time budget: ~60 min.</p></div>
+      <div class="pattern-card"><h4>2 Easy Coding Qs</h4><p>Array/String/LL basics. Direct implementation. Time budget: ~20 min each.</p></div>
+      <div class="pattern-card"><h4>1 Medium Coding Q</h4><p>Stack application, Tree traversal, or Sliding Window. Time budget: ~20 min.</p></div>
+      <div class="pattern-card"><h4>Language: Java</h4><p>BYOD — bring your own device. Use Scanner for input. Always write Time &amp; Space complexity.</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== ARRAYS ========== -->
+<div id="tab-array" class="tab-content">
+  <div class="lesson-container">
+    <div class="lesson-sidebar">
+      <div class="sidebar-nav">
+        <div class="sidebar-section">Arrays</div>
+        <div class="sidebar-item active" onclick="showLesson('arr','arr1',this)">Basics &amp; Traversal</div>
+        <div class="sidebar-item" onclick="showLesson('arr','arr2',this)">Linear &amp; Binary Search</div>
+        <div class="sidebar-item" onclick="showLesson('arr','arr3',this)">Bubble &amp; Selection Sort</div>
+        <div class="sidebar-item" onclick="showLesson('arr','arr4',this)">Two Pointers</div>
+        <div class="sidebar-item" onclick="showLesson('arr','arr5',this)">Sliding Window ⭐</div>
+        <div class="sidebar-item" onclick="showLesson('arr','arr6',this)">Practice Problems</div>
+      </div>
+    </div>
+    <div class="lesson-content">
+
+      <div id="arr-arr1" class="lesson-panel active">
+        <div class="concept-block">
+          <h2><span class="icon">📦</span>Array Basics &amp; Traversal</h2>
+          <p>An array stores elements of the same type in contiguous memory. Index starts at 0.</p>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Declare, Input, Reverse</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">import</span> java.util.Scanner;
+
+<span class="kw">public class</span> <span class="ty">ArrayBasics</span> {
+    <span class="kw">public static void</span> <span class="fn">main</span>(<span class="ty">String</span>[] args) {
+        <span class="ty">Scanner</span> sc = <span class="kw">new</span> <span class="ty">Scanner</span>(System.in);
+        <span class="kw">int</span> n = sc.nextInt();
+        <span class="kw">int</span>[] arr = <span class="kw">new int</span>[n];
+
+        <span class="cm">// Input</span>
+        <span class="kw">for</span> (<span class="kw">int</span> i = <span class="num">0</span>; i &lt; n; i++) arr[i] = sc.nextInt();
+
+        <span class="cm">// Reverse an Array</span>
+        <span class="kw">int</span> left = <span class="num">0</span>, right = n - <span class="num">1</span>;
+        <span class="kw">while</span> (left &lt; right) {
+            <span class="kw">int</span> temp = arr[left];
+            arr[left++] = arr[right];
+            arr[right--] = temp;
+        }
+
+        <span class="cm">// Print</span>
+        <span class="kw">for</span> (<span class="kw">int</span> x : arr) <span class="ty">System</span>.out.<span class="fn">print</span>(x + <span class="str">" "</span>);
+    }
+}</pre>
+          </div>
+          <div class="highlight-box">
+            <b style="color:var(--accent)">Check if Palindrome:</b> Compare arr[i] with arr[n-1-i] for i from 0 to n/2. If all match → palindrome.
+          </div>
+        </div>
+      </div>
+
+      <div id="arr-arr2" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">🔍</span>Linear &amp; Binary Search</h2>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Linear Search</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">int</span> <span class="fn">linearSearch</span>(<span class="kw">int</span>[] arr, <span class="kw">int</span> target) {
+    <span class="kw">for</span> (<span class="kw">int</span> i = <span class="num">0</span>; i &lt; arr.length; i++)
+        <span class="kw">if</span> (arr[i] == target) <span class="kw">return</span> i;
+    <span class="kw">return</span> -<span class="num">1</span>; <span class="cm">// not found</span>
+} <span class="cm">// Time: O(n) | Space: O(1)</span></pre>
+          </div>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Binary Search (sorted array)</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">int</span> <span class="fn">binarySearch</span>(<span class="kw">int</span>[] arr, <span class="kw">int</span> target) {
+    <span class="kw">int</span> left = <span class="num">0</span>, right = arr.length - <span class="num">1</span>;
+    <span class="kw">while</span> (left &lt;= right) {
+        <span class="kw">int</span> mid = left + (right - left) / <span class="num">2</span>; <span class="cm">// safe mid</span>
+        <span class="kw">if</span> (arr[mid] == target) <span class="kw">return</span> mid;
+        <span class="kw">else if</span> (arr[mid] &lt; target) left = mid + <span class="num">1</span>;
+        <span class="kw">else</span> right = mid - <span class="num">1</span>;
+    }
+    <span class="kw">return</span> -<span class="num">1</span>;
+} <span class="cm">// Time: O(log n) | Space: O(1)</span></pre>
+          </div>
+          <div class="trace-box">
+            <b style="color:var(--accent)">Binary Search Trace: arr=[1,3,5,7,9,11], target=7</b><br>
+            <div class="trace-step"><span class="ts-idx">step 1</span><span class="ts-arr">left=0, right=5, mid=2 → arr[2]=5 &lt; 7 → left=3</span></div>
+            <div class="trace-step"><span class="ts-idx">step 2</span><span class="ts-arr">left=3, right=5, mid=4 → arr[4]=9 &gt; 7 → right=3</span></div>
+            <div class="trace-step"><span class="ts-idx">step 3</span><span class="ts-arr">left=3, right=3, mid=3 → arr[3]=7 ✓ return 3</span></div>
+          </div>
+          <div class="warn-box">⚠️ Binary Search only works on <b>sorted</b> arrays! Always confirm sorted before applying.</div>
+        </div>
+      </div>
+
+      <div id="arr-arr3" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">🔃</span>Bubble Sort &amp; Selection Sort</h2>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Bubble Sort</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">void</span> <span class="fn">bubbleSort</span>(<span class="kw">int</span>[] arr) {
+    <span class="kw">int</span> n = arr.length;
+    <span class="kw">for</span> (<span class="kw">int</span> i = <span class="num">0</span>; i &lt; n - <span class="num">1</span>; i++) {
+        <span class="kw">for</span> (<span class="kw">int</span> j = <span class="num">0</span>; j &lt; n - i - <span class="num">1</span>; j++) {
+            <span class="kw">if</span> (arr[j] &gt; arr[j + <span class="num">1</span>]) {
+                <span class="kw">int</span> temp = arr[j];
+                arr[j] = arr[j + <span class="num">1</span>];
+                arr[j + <span class="num">1</span>] = temp; <span class="cm">// swap</span>
+            }
+        }
+    }
+} <span class="cm">// Time: O(n²) | Space: O(1)</span></pre>
+          </div>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Selection Sort</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">void</span> <span class="fn">selectionSort</span>(<span class="kw">int</span>[] arr) {
+    <span class="kw">int</span> n = arr.length;
+    <span class="kw">for</span> (<span class="kw">int</span> i = <span class="num">0</span>; i &lt; n - <span class="num">1</span>; i++) {
+        <span class="kw">int</span> minIdx = i;
+        <span class="kw">for</span> (<span class="kw">int</span> j = i + <span class="num">1</span>; j &lt; n; j++)
+            <span class="kw">if</span> (arr[j] &lt; arr[minIdx]) minIdx = j;
+        <span class="cm">// swap arr[i] with arr[minIdx]</span>
+        <span class="kw">int</span> temp = arr[minIdx];
+        arr[minIdx] = arr[i];
+        arr[i] = temp;
+    }
+} <span class="cm">// Time: O(n²) | Space: O(1)</span></pre>
+          </div>
+          <div class="highlight-box">
+            <b style="color:var(--accent)">Key Difference:</b><br>
+            Bubble Sort: compares adjacent elements, bubbles max to end each pass.<br>
+            Selection Sort: finds minimum in unsorted part, places it at beginning.
+          </div>
+        </div>
+      </div>
+
+      <div id="arr-arr4" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">👈👉</span>Two Pointer Technique</h2>
+          <p>Use two pointers from opposite ends or moving together to solve array problems in O(n).</p>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Two Sum II (sorted array)</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">int</span>[] <span class="fn">twoSum</span>(<span class="kw">int</span>[] arr, <span class="kw">int</span> target) {
+    <span class="kw">int</span> left = <span class="num">0</span>, right = arr.length - <span class="num">1</span>;
+    <span class="kw">while</span> (left &lt; right) {
+        <span class="kw">int</span> sum = arr[left] + arr[right];
+        <span class="kw">if</span> (sum == target) <span class="kw">return new int</span>[]{left, right};
+        <span class="kw">else if</span> (sum &lt; target) left++;
+        <span class="kw">else</span> right--;
+    }
+    <span class="kw">return new int</span>[]{-<span class="num">1</span>, -<span class="num">1</span>};
+} <span class="cm">// Time: O(n) | Space: O(1)</span></pre>
+          </div>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Move Zeroes</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">void</span> <span class="fn">moveZeroes</span>(<span class="kw">int</span>[] arr) {
+    <span class="kw">int</span> j = <span class="num">0</span>; <span class="cm">// pointer for next non-zero position</span>
+    <span class="kw">for</span> (<span class="kw">int</span> i = <span class="num">0</span>; i &lt; arr.length; i++)
+        <span class="kw">if</span> (arr[i] != <span class="num">0</span>) arr[j++] = arr[i];
+    <span class="kw">while</span> (j &lt; arr.length) arr[j++] = <span class="num">0</span>;
+} <span class="cm">// Time: O(n) | Space: O(1)</span></pre>
+          </div>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Remove Duplicates from Sorted Array</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">int</span> <span class="fn">removeDuplicates</span>(<span class="kw">int</span>[] arr) {
+    <span class="kw">if</span> (arr.length == <span class="num">0</span>) <span class="kw">return</span> <span class="num">0</span>;
+    <span class="kw">int</span> j = <span class="num">1</span>;
+    <span class="kw">for</span> (<span class="kw">int</span> i = <span class="num">1</span>; i &lt; arr.length; i++)
+        <span class="kw">if</span> (arr[i] != arr[i - <span class="num">1</span>]) arr[j++] = arr[i];
+    <span class="kw">return</span> j; <span class="cm">// new length</span>
+} <span class="cm">// Time: O(n) | Space: O(1)</span></pre>
+          </div>
+        </div>
+      </div>
+
+      <div id="arr-arr5" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">🪟</span>Sliding Window of Size K ⭐</h2>
+          <p>Fix window size K. Slide it across the array. Track sum/max. Avoids O(n·k) brute force.</p>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Sum / Average / Max of Subarray Size K</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">void</span> <span class="fn">slidingWindow</span>(<span class="kw">int</span>[] arr, <span class="kw">int</span> k) {
+    <span class="kw">int</span> n = arr.length;
+    <span class="kw">if</span> (n &lt; k) { <span class="ty">System</span>.out.<span class="fn">println</span>(<span class="str">"Invalid"</span>); <span class="kw">return</span>; }
+
+    <span class="kw">int</span> windowSum = <span class="num">0</span>;
+    <span class="cm">// Build first window</span>
+    <span class="kw">for</span> (<span class="kw">int</span> i = <span class="num">0</span>; i &lt; k; i++) windowSum += arr[i];
+
+    <span class="kw">int</span> maxSum = windowSum;
+
+    <span class="cm">// Slide window</span>
+    <span class="kw">for</span> (<span class="kw">int</span> i = k; i &lt; n; i++) {
+        windowSum += arr[i] - arr[i - k]; <span class="cm">// add new, remove old</span>
+        maxSum = <span class="ty">Math</span>.<span class="fn">max</span>(maxSum, windowSum);
+        <span class="ty">System</span>.out.<span class="fn">println</span>(<span class="str">"Window ["</span>+(i-k+1)+<span class="str">","</span>+i+<span class="str">"] Sum="</span>+windowSum);
+    }
+    <span class="ty">System</span>.out.<span class="fn">println</span>(<span class="str">"Max Sum = "</span> + maxSum);
+} <span class="cm">// Time: O(n) | Space: O(1)</span></pre>
+          </div>
+          <div class="trace-box">
+            <b style="color:var(--accent)">Trace: arr=[2,1,5,1,3,2], k=3</b><br>
+            <div class="trace-step"><span class="ts-idx">init</span><span class="ts-arr">windowSum = 2+1+5 = 8</span></div>
+            <div class="trace-step"><span class="ts-idx">i=3</span><span class="ts-arr">+arr[3]=1, -arr[0]=2 → sum=7 [1,5,1]</span></div>
+            <div class="trace-step"><span class="ts-idx">i=4</span><span class="ts-arr">+arr[4]=3, -arr[1]=1 → sum=9 [5,1,3] ✓MAX</span></div>
+            <div class="trace-step"><span class="ts-idx">i=5</span><span class="ts-arr">+arr[5]=2, -arr[2]=5 → sum=6 [1,3,2]</span></div>
+            <div class="trace-step" style="color:var(--green)">Max Sum = 9 ✓</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="arr-arr6" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">📝</span>All Practice Problems (Quick Reference)</h2>
+          <div class="highlight-box">
+            <b style="color:var(--accent)">10 Questions from Syllabus:</b><br><br>
+            1. Reverse an Array — two pointer swap<br>
+            2. Check if Array is Palindrome — compare left &amp; right<br>
+            3. Two Sum II (Sorted Array) — two pointers<br>
+            4. Remove Duplicates from Sorted Array — two pointers<br>
+            5. Move Zeroes — partition technique<br>
+            6. Sum of Subarray of Size K — sliding window<br>
+            7. Average of Subarray of Size K — sum / k each slide<br>
+            8. Maximum Element in Subarray of Size K — track max<br>
+            9. Count Subarrays of Size K — n - k + 1<br>
+            10. Find All Anagrams in a String — frequency map + sliding window
+          </div>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Count Subarrays of Size K</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="cm">// Number of subarrays of exactly size k = n - k + 1</span>
+<span class="kw">int</span> <span class="fn">countSubarrays</span>(<span class="kw">int</span> n, <span class="kw">int</span> k) {
+    <span class="kw">return</span> n >= k ? n - k + <span class="num">1</span> : <span class="num">0</span>;
+}</pre>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ========== STRING ========== -->
+<div id="tab-string" class="tab-content">
+  <div class="lesson-container">
+    <div class="lesson-sidebar">
+      <div class="sidebar-nav">
+        <div class="sidebar-section">String</div>
+        <div class="sidebar-item active" onclick="showLesson('str','str1',this)">String Basics</div>
+        <div class="sidebar-item" onclick="showLesson('str','str2',this)">Reverse &amp; Palindrome</div>
+        <div class="sidebar-item" onclick="showLesson('str','str3',this)">Vowels &amp; Characters</div>
+        <div class="sidebar-item" onclick="showLesson('str','str4',this)">Word Operations</div>
+        <div class="sidebar-item" onclick="showLesson('str','str5',this)">Anagram Check</div>
+      </div>
+    </div>
+    <div class="lesson-content">
+
+      <div id="str-str1" class="lesson-panel active">
+        <div class="concept-block">
+          <h2><span class="icon">🔤</span>String Basics in Java</h2>
+          <p>Strings are immutable in Java. Use <code style="color:var(--accent)">StringBuilder</code> for efficient modification.</p>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Common String Methods</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="ty">String</span> s = <span class="str">"Hello World"</span>;
+s.<span class="fn">length</span>();          <span class="cm">// 11</span>
+s.<span class="fn">charAt</span>(<span class="num">0</span>);         <span class="cm">// 'H'</span>
+s.<span class="fn">toUpperCase</span>();     <span class="cm">// "HELLO WORLD"</span>
+s.<span class="fn">toLowerCase</span>();     <span class="cm">// "hello world"</span>
+s.<span class="fn">substring</span>(<span class="num">6</span>);      <span class="cm">// "World"</span>
+s.<span class="fn">substring</span>(<span class="num">0</span>,<span class="num">5</span>);   <span class="cm">// "Hello"</span>
+s.<span class="fn">trim</span>();             <span class="cm">// removes leading/trailing spaces</span>
+s.<span class="fn">replace</span>(<span class="str">'l'</span>,<span class="str">'x'</span>); <span class="cm">// "Hexxo Worxd"</span>
+s.<span class="fn">contains</span>(<span class="str">"World"</span>);<span class="cm">// true</span>
+s.<span class="fn">split</span>(<span class="str">" "</span>);        <span class="cm">// ["Hello","World"]</span>
+s.<span class="fn">toCharArray</span>();     <span class="cm">// char array</span>
+
+<span class="cm">// Character utility methods</span>
+<span class="ty">Character</span>.<span class="fn">isLetter</span>(<span class="str">'a'</span>);    <span class="cm">// true</span>
+<span class="ty">Character</span>.<span class="fn">isDigit</span>(<span class="str">'3'</span>);     <span class="cm">// true</span>
+<span class="ty">Character</span>.<span class="fn">isUpperCase</span>(<span class="str">'A'</span>); <span class="cm">// true</span>
+<span class="ty">Character</span>.<span class="fn">toLowerCase</span>(<span class="str">'A'</span>);<span class="cm">// 'a'</span></pre>
+          </div>
+        </div>
+      </div>
+
+      <div id="str-str2" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">🔁</span>Reverse a String &amp; Check Palindrome</h2>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Reverse a String</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="ty">String</span> <span class="fn">reverse</span>(<span class="ty">String</span> s) {
+    <span class="kw">return new</span> <span class="ty">StringBuilder</span>(s).<span class="fn">reverse</span>().<span class="fn">toString</span>();
+}
+
+<span class="cm">// Manual approach:</span>
+<span class="ty">String</span> <span class="fn">reverseManual</span>(<span class="ty">String</span> s) {
+    <span class="kw">char</span>[] ch = s.<span class="fn">toCharArray</span>();
+    <span class="kw">int</span> l = <span class="num">0</span>, r = ch.length - <span class="num">1</span>;
+    <span class="kw">while</span> (l &lt; r) {
+        <span class="kw">char</span> temp = ch[l]; ch[l++] = ch[r]; ch[r--] = temp;
+    }
+    <span class="kw">return new</span> <span class="ty">String</span>(ch);
+}</pre>
+          </div>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Check Palindrome String</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">boolean</span> <span class="fn">isPalindrome</span>(<span class="ty">String</span> s) {
+    <span class="kw">int</span> l = <span class="num">0</span>, r = s.<span class="fn">length</span>() - <span class="num">1</span>;
+    <span class="kw">while</span> (l &lt; r) {
+        <span class="kw">if</span> (s.<span class="fn">charAt</span>(l++) != s.<span class="fn">charAt</span>(r--)) <span class="kw">return false</span>;
+    }
+    <span class="kw">return true</span>;
+}</pre>
+          </div>
+        </div>
+      </div>
+
+      <div id="str-str3" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">🔡</span>Count Vowels, Reverse Vowels, Count Occurrence</h2>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Count Vowels &amp; Consonants</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">void</span> <span class="fn">countVC</span>(<span class="ty">String</span> s) {
+    s = s.<span class="fn">toLowerCase</span>();
+    <span class="kw">int</span> vowels = <span class="num">0</span>, consonants = <span class="num">0</span>;
+    <span class="kw">for</span> (<span class="kw">char</span> c : s.<span class="fn">toCharArray</span>()) {
+        <span class="kw">if</span> (<span class="str">"aeiou"</span>.<span class="fn">indexOf</span>(c) >= <span class="num">0</span>) vowels++;
+        <span class="kw">else if</span> (<span class="ty">Character</span>.<span class="fn">isLetter</span>(c)) consonants++;
+    }
+    <span class="ty">System</span>.out.<span class="fn">println</span>(<span class="str">"Vowels: "</span>+vowels+<span class="str">", Consonants: "</span>+consonants);
+}</pre>
+          </div>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Reverse Vowels of String</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="ty">String</span> <span class="fn">reverseVowels</span>(<span class="ty">String</span> s) {
+    <span class="kw">char</span>[] ch = s.<span class="fn">toCharArray</span>();
+    <span class="kw">int</span> l = <span class="num">0</span>, r = ch.length - <span class="num">1</span>;
+    <span class="ty">String</span> vowels = <span class="str">"aeiouAEIOU"</span>;
+    <span class="kw">while</span> (l &lt; r) {
+        <span class="kw">while</span> (l &lt; r &amp;&amp; vowels.<span class="fn">indexOf</span>(ch[l]) &lt; <span class="num">0</span>) l++;
+        <span class="kw">while</span> (l &lt; r &amp;&amp; vowels.<span class="fn">indexOf</span>(ch[r]) &lt; <span class="num">0</span>) r--;
+        <span class="kw">char</span> tmp = ch[l]; ch[l++] = ch[r]; ch[r--] = tmp;
+    }
+    <span class="kw">return new</span> <span class="ty">String</span>(ch);
+}</pre>
+          </div>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Count Occurrence &amp; Remove Spaces</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">int</span> <span class="fn">countOccurrence</span>(<span class="ty">String</span> s, <span class="kw">char</span> target) {
+    <span class="kw">int</span> count = <span class="num">0</span>;
+    <span class="kw">for</span> (<span class="kw">char</span> c : s.<span class="fn">toCharArray</span>()) <span class="kw">if</span> (c == target) count++;
+    <span class="kw">return</span> count;
+}
+
+<span class="ty">String</span> <span class="fn">removeSpaces</span>(<span class="ty">String</span> s) {
+    <span class="kw">return</span> s.<span class="fn">replace</span>(<span class="str">" "</span>, <span class="str">""</span>);
+    <span class="cm">// or: s.replaceAll("\\s+", "")</span>
+}</pre>
+          </div>
+        </div>
+      </div>
+
+      <div id="str-str4" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">📝</span>Reverse Each Word of String</h2>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Reverse Each Word</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="ty">String</span> <span class="fn">reverseEachWord</span>(<span class="ty">String</span> s) {
+    <span class="ty">String</span>[] words = s.<span class="fn">trim</span>().<span class="fn">split</span>(<span class="str">"\\s+"</span>);
+    <span class="ty">StringBuilder</span> sb = <span class="kw">new</span> <span class="ty">StringBuilder</span>();
+    <span class="kw">for</span> (<span class="ty">String</span> w : words) {
+        sb.<span class="fn">append</span>(<span class="kw">new</span> <span class="ty">StringBuilder</span>(w).<span class="fn">reverse</span>()).<span class="fn">append</span>(<span class="str">' '</span>);
+    }
+    <span class="kw">return</span> sb.<span class="fn">toString</span>().<span class="fn">trim</span>();
+}
+<span class="cm">// "hello world" → "olleh dlrow"</span></pre>
+          </div>
+          <div class="highlight-box">
+            <b style="color:var(--accent)">Example:</b> Input: "I love Java" → Output: "I evol avaJ"
+          </div>
+        </div>
+      </div>
+
+      <div id="str-str5" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">🔀</span>Anagram Check (Find All Anagrams)</h2>
+          <p>Two strings are anagrams if they have the same character frequencies.</p>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Check if Two Strings are Anagram</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">boolean</span> <span class="fn">isAnagram</span>(<span class="ty">String</span> s, <span class="ty">String</span> t) {
+    <span class="kw">if</span> (s.<span class="fn">length</span>() != t.<span class="fn">length</span>()) <span class="kw">return false</span>;
+    <span class="kw">int</span>[] freq = <span class="kw">new int</span>[<span class="num">26</span>];
+    <span class="kw">for</span> (<span class="kw">int</span> i = <span class="num">0</span>; i &lt; s.<span class="fn">length</span>(); i++) {
+        freq[s.<span class="fn">charAt</span>(i) - <span class="str">'a'</span>]++;
+        freq[t.<span class="fn">charAt</span>(i) - <span class="str">'a'</span>]--;
+    }
+    <span class="kw">for</span> (<span class="kw">int</span> f : freq) <span class="kw">if</span> (f != <span class="num">0</span>) <span class="kw">return false</span>;
+    <span class="kw">return true</span>;
+} <span class="cm">// Time: O(n) | Space: O(1)</span></pre>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ========== LINKED LIST ========== -->
+<div id="tab-linkedlist" class="tab-content">
+  <div class="lesson-container">
+    <div class="lesson-sidebar">
+      <div class="sidebar-nav">
+        <div class="sidebar-section">Linked List</div>
+        <div class="sidebar-item active" onclick="showLesson('ll','ll1',this)">Node Structure</div>
+        <div class="sidebar-item" onclick="showLesson('ll','ll2',this)">Insert at Beginning/End</div>
+        <div class="sidebar-item" onclick="showLesson('ll','ll3',this)">Delete First/Last Node</div>
+        <div class="sidebar-item" onclick="showLesson('ll','ll4',this)">Count Nodes</div>
+        <div class="sidebar-item" onclick="showLesson('ll','ll5',this)">Doubly Linked List</div>
+        <div class="sidebar-item" onclick="showLesson('ll','ll6',this)">Circular Linked List</div>
+      </div>
+    </div>
+    <div class="lesson-content">
+
+      <div id="ll-ll1" class="lesson-panel active">
+        <div class="concept-block">
+          <h2><span class="icon">🔗</span>Linked List Node Structure</h2>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Node &amp; LinkedList Class</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">class</span> <span class="ty">Node</span> {
+    <span class="kw">int</span> data;
+    <span class="ty">Node</span> next;
+    <span class="fn">Node</span>(<span class="kw">int</span> data) {
+        <span class="kw">this</span>.data = data;
+        <span class="kw">this</span>.next = <span class="kw">null</span>;
+    }
+}
+
+<span class="kw">class</span> <span class="ty">LinkedList</span> {
+    <span class="ty">Node</span> head = <span class="kw">null</span>;
+
+    <span class="cm">// Traverse and print</span>
+    <span class="kw">void</span> <span class="fn">display</span>() {
+        <span class="ty">Node</span> curr = head;
+        <span class="kw">while</span> (curr != <span class="kw">null</span>) {
+            <span class="ty">System</span>.out.<span class="fn">print</span>(curr.data + <span class="str">" → "</span>);
+            curr = curr.next;
+        }
+        <span class="ty">System</span>.out.<span class="fn">println</span>(<span class="str">"null"</span>);
+    }
+}</pre>
+          </div>
+          <div class="highlight-box">
+            <b style="color:var(--accent)">3 Golden Rules:</b><br>
+            1. Always check null before accessing .next or .data<br>
+            2. Save the next pointer before modifying links<br>
+            3. Draw the list on paper before writing code
+          </div>
+        </div>
+      </div>
+
+      <div id="ll-ll2" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">➕</span>Insert at Beginning &amp; End</h2>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Insert at Beginning</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">void</span> <span class="fn">insertAtBeginning</span>(<span class="kw">int</span> data) {
+    <span class="ty">Node</span> newNode = <span class="kw">new</span> <span class="ty">Node</span>(data);
+    newNode.next = head; <span class="cm">// point to old head</span>
+    head = newNode;      <span class="cm">// update head</span>
+} <span class="cm">// Time: O(1)</span></pre>
+          </div>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Insert at End</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">void</span> <span class="fn">insertAtEnd</span>(<span class="kw">int</span> data) {
+    <span class="ty">Node</span> newNode = <span class="kw">new</span> <span class="ty">Node</span>(data);
+    <span class="kw">if</span> (head == <span class="kw">null</span>) { head = newNode; <span class="kw">return</span>; }
+    <span class="ty">Node</span> curr = head;
+    <span class="kw">while</span> (curr.next != <span class="kw">null</span>) curr = curr.next;
+    curr.next = newNode; <span class="cm">// link last node to new</span>
+} <span class="cm">// Time: O(n)</span></pre>
+          </div>
+          <div class="trace-box">
+            <b style="color:var(--accent)">Insert 5 at Beginning: head→1→2→3→null</b><br>
+            <div class="trace-step"><span class="ts-idx">step 1</span><span class="ts-arr">newNode(5).next = head (1)</span></div>
+            <div class="trace-step"><span class="ts-idx">step 2</span><span class="ts-arr">head = newNode(5)</span></div>
+            <div class="trace-step" style="color:var(--green)">Result: head→5→1→2→3→null ✓</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="ll-ll3" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">➖</span>Delete First &amp; Last Node</h2>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Delete First Node</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">void</span> <span class="fn">deleteFirst</span>() {
+    <span class="kw">if</span> (head == <span class="kw">null</span>) { <span class="ty">System</span>.out.<span class="fn">println</span>(<span class="str">"Empty list"</span>); <span class="kw">return</span>; }
+    head = head.next; <span class="cm">// move head forward</span>
+} <span class="cm">// Time: O(1)</span></pre>
+          </div>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Delete Last Node</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">void</span> <span class="fn">deleteLast</span>() {
+    <span class="kw">if</span> (head == <span class="kw">null</span>) <span class="kw">return</span>;
+    <span class="kw">if</span> (head.next == <span class="kw">null</span>) { head = <span class="kw">null</span>; <span class="kw">return</span>; } <span class="cm">// only 1 node</span>
+    <span class="ty">Node</span> curr = head;
+    <span class="kw">while</span> (curr.next.next != <span class="kw">null</span>) curr = curr.next;
+    curr.next = <span class="kw">null</span>; <span class="cm">// disconnect last node</span>
+} <span class="cm">// Time: O(n)</span></pre>
+          </div>
+        </div>
+      </div>
+
+      <div id="ll-ll4" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">🔢</span>Count Number of Nodes</h2>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Count Nodes</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">int</span> <span class="fn">countNodes</span>() {
+    <span class="kw">int</span> count = <span class="num">0</span>;
+    <span class="ty">Node</span> curr = head;
+    <span class="kw">while</span> (curr != <span class="kw">null</span>) {
+        count++;
+        curr = curr.next;
+    }
+    <span class="kw">return</span> count;
+} <span class="cm">// Time: O(n) | Space: O(1)</span></pre>
+          </div>
+          <div class="success-box">✅ Complete SLL implementation — combine Node class + all 5 methods above for exam.</div>
+        </div>
+      </div>
+
+      <div id="ll-ll5" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">↔️</span>Doubly Linked List</h2>
+          <p>Each node has both <code style="color:var(--accent)">next</code> and <code style="color:var(--accent)">prev</code> pointers.</p>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Doubly Linked List Node &amp; Insert</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">class</span> <span class="ty">DNode</span> {
+    <span class="kw">int</span> data;
+    <span class="ty">DNode</span> next, prev;
+    <span class="fn">DNode</span>(<span class="kw">int</span> data) { <span class="kw">this</span>.data = data; }
+}
+
+<span class="cm">// Insert at beginning of DLL</span>
+<span class="ty">DNode</span> <span class="fn">insertFront</span>(<span class="ty">DNode</span> head, <span class="kw">int</span> data) {
+    <span class="ty">DNode</span> node = <span class="kw">new</span> <span class="ty">DNode</span>(data);
+    node.next = head;
+    <span class="kw">if</span> (head != <span class="kw">null</span>) head.prev = node;
+    <span class="kw">return</span> node; <span class="cm">// new head</span>
+}
+
+<span class="cm">// Delete a node in DLL</span>
+<span class="kw">void</span> <span class="fn">deleteNode</span>(<span class="ty">DNode</span> node) {
+    <span class="kw">if</span> (node.prev != <span class="kw">null</span>) node.prev.next = node.next;
+    <span class="kw">if</span> (node.next != <span class="kw">null</span>) node.next.prev = node.prev;
+}</pre>
+          </div>
+        </div>
+      </div>
+
+      <div id="ll-ll6" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">🔄</span>Circular Linked List</h2>
+          <p>Last node points back to head. No null at end.</p>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Circular LL Insert &amp; Traverse</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="cm">// Insert at end of Circular LL</span>
+<span class="ty">Node</span> <span class="fn">insertCircular</span>(<span class="ty">Node</span> head, <span class="kw">int</span> data) {
+    <span class="ty">Node</span> node = <span class="kw">new</span> <span class="ty">Node</span>(data);
+    <span class="kw">if</span> (head == <span class="kw">null</span>) { node.next = node; <span class="kw">return</span> node; }
+    <span class="ty">Node</span> curr = head;
+    <span class="kw">while</span> (curr.next != head) curr = curr.next;
+    curr.next = node;
+    node.next = head; <span class="cm">// circular link</span>
+    <span class="kw">return</span> head;
+}
+
+<span class="cm">// Traverse Circular LL</span>
+<span class="kw">void</span> <span class="fn">displayCircular</span>(<span class="ty">Node</span> head) {
+    <span class="kw">if</span> (head == <span class="kw">null</span>) <span class="kw">return</span>;
+    <span class="ty">Node</span> curr = head;
+    <span class="kw">do</span> {
+        <span class="ty">System</span>.out.<span class="fn">print</span>(curr.data + <span class="str">" → "</span>);
+        curr = curr.next;
+    } <span class="kw">while</span> (curr != head);
+    <span class="ty">System</span>.out.<span class="fn">println</span>(<span class="str">"(back to head)"</span>);
+}</pre>
+          </div>
+          <div class="warn-box">⚠️ Always use <code>do-while</code> loop for circular LL traversal to ensure head is visited!</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ========== STACK & QUEUE ========== -->
+<div id="tab-stack" class="tab-content">
+  <div class="lesson-container">
+    <div class="lesson-sidebar">
+      <div class="sidebar-nav">
+        <div class="sidebar-section">Stack &amp; Queue</div>
+        <div class="sidebar-item active" onclick="showLesson('st','st1',this)">Stack — Array Based</div>
+        <div class="sidebar-item" onclick="showLesson('st','st2',this)">Valid Parentheses ⭐</div>
+        <div class="sidebar-item" onclick="showLesson('st','st3',this)">Next Greater Element</div>
+        <div class="sidebar-item" onclick="showLesson('st','st4',this)">Infix to Postfix</div>
+        <div class="sidebar-item" onclick="showLesson('st','st5',this)">Queue — Array Based</div>
+        <div class="sidebar-item" onclick="showLesson('st','st6',this)">Circular Queue &amp; Deque</div>
+      </div>
+    </div>
+    <div class="lesson-content">
+
+      <div id="st-st1" class="lesson-panel active">
+        <div class="concept-block">
+          <h2><span class="icon">📚</span>Stack — Array Based Implementation</h2>
+          <p>LIFO: Last In, First Out. Top tracks the latest element.</p>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Stack using Array</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">class</span> <span class="ty">Stack</span> {
+    <span class="kw">int</span>[] arr;
+    <span class="kw">int</span> top = -<span class="num">1</span>;
+    <span class="kw">int</span> capacity;
+
+    <span class="fn">Stack</span>(<span class="kw">int</span> size) { arr = <span class="kw">new int</span>[size]; capacity = size; }
+
+    <span class="kw">void</span> <span class="fn">push</span>(<span class="kw">int</span> val) {
+        <span class="kw">if</span> (top == capacity - <span class="num">1</span>) { <span class="ty">System</span>.out.<span class="fn">println</span>(<span class="str">"Stack Overflow"</span>); <span class="kw">return</span>; }
+        arr[++top] = val;
+    }
+
+    <span class="kw">int</span> <span class="fn">pop</span>() {
+        <span class="kw">if</span> (top == -<span class="num">1</span>) { <span class="ty">System</span>.out.<span class="fn">println</span>(<span class="str">"Stack Underflow"</span>); <span class="kw">return</span> -<span class="num">1</span>; }
+        <span class="kw">return</span> arr[top--];
+    }
+
+    <span class="kw">int</span> <span class="fn">peek</span>() {
+        <span class="kw">if</span> (top == -<span class="num">1</span>) <span class="kw">return</span> -<span class="num">1</span>;
+        <span class="kw">return</span> arr[top];
+    }
+
+    <span class="kw">boolean</span> <span class="fn">isEmpty</span>() { <span class="kw">return</span> top == -<span class="num">1</span>; }
+    <span class="kw">boolean</span> <span class="fn">isFull</span>()  { <span class="kw">return</span> top == capacity - <span class="num">1</span>; }
+}</pre>
+          </div>
+        </div>
+      </div>
+
+      <div id="st-st2" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">✅</span>Valid Parentheses ⭐ (Most Important Stack Q)</h2>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Valid Parentheses</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">boolean</span> <span class="fn">isValid</span>(<span class="ty">String</span> s) {
+    <span class="ty">Stack</span>&lt;<span class="ty">Character</span>&gt; stack = <span class="kw">new</span> <span class="ty">Stack</span>&lt;&gt;();
+    <span class="kw">for</span> (<span class="kw">char</span> c : s.<span class="fn">toCharArray</span>()) {
+        <span class="kw">if</span> (c == <span class="str">'('</span> || c == <span class="str">'['</span> || c == <span class="str">'{'</span>)
+            stack.<span class="fn">push</span>(c);
+        <span class="kw">else</span> {
+            <span class="kw">if</span> (stack.<span class="fn">isEmpty</span>()) <span class="kw">return false</span>;
+            <span class="kw">char</span> top = stack.<span class="fn">pop</span>();
+            <span class="kw">if</span> (c == <span class="str">')'</span> &amp;&amp; top != <span class="str">'('</span>) <span class="kw">return false</span>;
+            <span class="kw">if</span> (c == <span class="str">']'</span> &amp;&amp; top != <span class="str">'['</span>) <span class="kw">return false</span>;
+            <span class="kw">if</span> (c == <span class="str">'}'</span> &amp;&amp; top != <span class="str">'{'</span>) <span class="kw">return false</span>;
+        }
+    }
+    <span class="kw">return</span> stack.<span class="fn">isEmpty</span>(); <span class="cm">// must be empty at end</span>
+}</pre>
+          </div>
+          <div class="trace-box">
+            <b style="color:var(--accent)">Trace: "({[]})"</b><br>
+            <div class="trace-step"><span class="ts-idx">'('</span><span class="ts-arr">push → stack: ['(']</span></div>
+            <div class="trace-step"><span class="ts-idx">'{'</span><span class="ts-arr">push → stack: ['(', '{']</span></div>
+            <div class="trace-step"><span class="ts-idx">'['</span><span class="ts-arr">push → stack: ['(', '{', '[']</span></div>
+            <div class="trace-step"><span class="ts-idx">']'</span><span class="ts-arr">pop '[' → match ✓ stack: ['(', '{']</span></div>
+            <div class="trace-step"><span class="ts-idx">'}'</span><span class="ts-arr">pop '{' → match ✓ stack: ['(']</span></div>
+            <div class="trace-step"><span class="ts-idx">')'</span><span class="ts-arr">pop '(' → match ✓ stack: []</span></div>
+            <div class="trace-step" style="color:var(--green)">Stack empty → return true ✓</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="st-st3" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">📈</span>Next Greater Element</h2>
+          <p>For each element, find the first element to its right that is greater. Use monotonic stack.</p>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Next Greater Element</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">int</span>[] <span class="fn">nextGreater</span>(<span class="kw">int</span>[] arr) {
+    <span class="kw">int</span> n = arr.length;
+    <span class="kw">int</span>[] result = <span class="kw">new int</span>[n];
+    <span class="ty">Arrays</span>.<span class="fn">fill</span>(result, -<span class="num">1</span>); <span class="cm">// default: no greater element</span>
+    <span class="ty">Deque</span>&lt;<span class="ty">Integer</span>&gt; stack = <span class="kw">new</span> <span class="ty">ArrayDeque</span>&lt;&gt;();
+
+    <span class="kw">for</span> (<span class="kw">int</span> i = <span class="num">0</span>; i &lt; n; i++) {
+        <span class="cm">// Pop elements smaller than current</span>
+        <span class="kw">while</span> (!stack.<span class="fn">isEmpty</span>() &amp;&amp; arr[stack.<span class="fn">peek</span>()] &lt; arr[i])
+            result[stack.<span class="fn">pop</span>()] = arr[i];
+        stack.<span class="fn">push</span>(i);
+    }
+    <span class="kw">return</span> result;
+} <span class="cm">// Time: O(n) | Space: O(n)</span></pre>
+          </div>
+          <div class="highlight-box">
+            <b style="color:var(--accent)">Example:</b> [4, 5, 2, 10, 8]<br>
+            NGE: [5, 10, 10, -1, -1]
+          </div>
+        </div>
+      </div>
+
+      <div id="st-st4" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">📐</span>Infix to Postfix Conversion</h2>
+          <p>Convert <code style="color:var(--accent)">a+b*c</code> → <code style="color:var(--green)">abc*+</code>. Use operator precedence and stack.</p>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Infix to Postfix</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">int</span> <span class="fn">prec</span>(<span class="kw">char</span> op) {
+    <span class="kw">if</span> (op == <span class="str">'+'</span> || op == <span class="str">'-'</span>) <span class="kw">return</span> <span class="num">1</span>;
+    <span class="kw">if</span> (op == <span class="str">'*'</span> || op == <span class="str">'/'</span>) <span class="kw">return</span> <span class="num">2</span>;
+    <span class="kw">return</span> <span class="num">0</span>;
+}
+
+<span class="ty">String</span> <span class="fn">infixToPostfix</span>(<span class="ty">String</span> exp) {
+    <span class="ty">StringBuilder</span> result = <span class="kw">new</span> <span class="ty">StringBuilder</span>();
+    <span class="ty">Stack</span>&lt;<span class="ty">Character</span>&gt; stack = <span class="kw">new</span> <span class="ty">Stack</span>&lt;&gt;();
+    <span class="kw">for</span> (<span class="kw">char</span> c : exp.<span class="fn">toCharArray</span>()) {
+        <span class="kw">if</span> (<span class="ty">Character</span>.<span class="fn">isLetterOrDigit</span>(c)) {
+            result.<span class="fn">append</span>(c);
+        } <span class="kw">else if</span> (c == <span class="str">'('</span>) {
+            stack.<span class="fn">push</span>(c);
+        } <span class="kw">else if</span> (c == <span class="str">')'</span>) {
+            <span class="kw">while</span> (!stack.<span class="fn">isEmpty</span>() &amp;&amp; stack.<span class="fn">peek</span>() != <span class="str">'('</span>)
+                result.<span class="fn">append</span>(stack.<span class="fn">pop</span>());
+            stack.<span class="fn">pop</span>(); <span class="cm">// remove '('</span>
+        } <span class="kw">else</span> { <span class="cm">// operator</span>
+            <span class="kw">while</span> (!stack.<span class="fn">isEmpty</span>() &amp;&amp; <span class="fn">prec</span>(stack.<span class="fn">peek</span>()) >= <span class="fn">prec</span>(c))
+                result.<span class="fn">append</span>(stack.<span class="fn">pop</span>());
+            stack.<span class="fn">push</span>(c);
+        }
+    }
+    <span class="kw">while</span> (!stack.<span class="fn">isEmpty</span>()) result.<span class="fn">append</span>(stack.<span class="fn">pop</span>());
+    <span class="kw">return</span> result.<span class="fn">toString</span>();
+}
+<span class="cm">// "a+b*c" → "abc*+"</span></pre>
+          </div>
+        </div>
+      </div>
+
+      <div id="st-st5" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">🚶</span>Queue — Array Based (FIFO)</h2>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Queue using Array</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">class</span> <span class="ty">Queue</span> {
+    <span class="kw">int</span>[] arr;
+    <span class="kw">int</span> front = <span class="num">0</span>, rear = -<span class="num">1</span>, size = <span class="num">0</span>, capacity;
+
+    <span class="fn">Queue</span>(<span class="kw">int</span> cap) { arr = <span class="kw">new int</span>[cap]; capacity = cap; }
+
+    <span class="kw">void</span> <span class="fn">enqueue</span>(<span class="kw">int</span> val) {
+        <span class="kw">if</span> (size == capacity) { <span class="ty">System</span>.out.<span class="fn">println</span>(<span class="str">"Queue Full"</span>); <span class="kw">return</span>; }
+        rear = (rear + <span class="num">1</span>) % capacity;
+        arr[rear] = val;
+        size++;
+    }
+
+    <span class="kw">int</span> <span class="fn">dequeue</span>() {
+        <span class="kw">if</span> (size == <span class="num">0</span>) { <span class="ty">System</span>.out.<span class="fn">println</span>(<span class="str">"Queue Empty"</span>); <span class="kw">return</span> -<span class="num">1</span>; }
+        <span class="kw">int</span> val = arr[front];
+        front = (front + <span class="num">1</span>) % capacity;
+        size--;
+        <span class="kw">return</span> val;
+    }
+
+    <span class="kw">boolean</span> <span class="fn">isEmpty</span>() { <span class="kw">return</span> size == <span class="num">0</span>; }
+}</pre>
+          </div>
+        </div>
+      </div>
+
+      <div id="st-st6" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">🔄</span>Circular Queue &amp; Deque</h2>
+          <p>Circular Queue reuses empty spaces. The Queue above already uses circular indexing with <code style="color:var(--accent)">(rear+1) % capacity</code>.</p>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Deque (Double-Ended Queue)</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="cm">// Java's built-in Deque — use in exams!</span>
+<span class="ty">Deque</span>&lt;<span class="ty">Integer</span>&gt; dq = <span class="kw">new</span> <span class="ty">ArrayDeque</span>&lt;&gt;();
+
+dq.<span class="fn">addFirst</span>(<span class="num">1</span>);   <span class="cm">// add to front</span>
+dq.<span class="fn">addLast</span>(<span class="num">2</span>);    <span class="cm">// add to rear</span>
+dq.<span class="fn">removeFirst</span>(); <span class="cm">// remove from front</span>
+dq.<span class="fn">removeLast</span>();  <span class="cm">// remove from rear</span>
+dq.<span class="fn">peekFirst</span>();   <span class="cm">// view front without removing</span>
+dq.<span class="fn">peekLast</span>();    <span class="cm">// view rear without removing</span></pre>
+          </div>
+          <div class="highlight-box">
+            <b style="color:var(--accent)">Key Concept:</b><br>
+            Circular Queue advantage: rear wraps around, reuses freed front slots → no wasted space.<br>
+            Deque: can add/remove from both ends, O(1) per operation.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ========== TREE ========== -->
+<div id="tab-tree" class="tab-content">
+  <div class="lesson-container">
+    <div class="lesson-sidebar">
+      <div class="sidebar-nav">
+        <div class="sidebar-section">Trees</div>
+        <div class="sidebar-item active" onclick="showLesson('tr','tr1',this)">Tree Basics &amp; Node</div>
+        <div class="sidebar-item" onclick="showLesson('tr','tr2',this)">Inorder Traversal</div>
+        <div class="sidebar-item" onclick="showLesson('tr','tr3',this)">Preorder Traversal</div>
+        <div class="sidebar-item" onclick="showLesson('tr','tr4',this)">Postorder Traversal</div>
+        <div class="sidebar-item" onclick="showLesson('tr','tr5',this)">Height &amp; Count Nodes</div>
+        <div class="sidebar-item" onclick="showLesson('tr','tr6',this)">Same Tree &amp; BST</div>
+      </div>
+    </div>
+    <div class="lesson-content">
+
+      <div id="tr-tr1" class="lesson-panel active">
+        <div class="concept-block">
+          <h2><span class="icon">🌳</span>Binary Tree — Node Structure</h2>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Tree Node</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">class</span> <span class="ty">TreeNode</span> {
+    <span class="kw">int</span> val;
+    <span class="ty">TreeNode</span> left, right;
+    <span class="fn">TreeNode</span>(<span class="kw">int</span> val) {
+        <span class="kw">this</span>.val = val;
+        left = right = <span class="kw">null</span>;
+    }
+}
+
+<span class="cm">// Build a sample tree:</span>
+<span class="cm">//        1</span>
+<span class="cm">//       / \</span>
+<span class="cm">//      2   3</span>
+<span class="cm">//     / \</span>
+<span class="cm">//    4   5</span>
+<span class="ty">TreeNode</span> root = <span class="kw">new</span> <span class="ty">TreeNode</span>(<span class="num">1</span>);
+root.left  = <span class="kw">new</span> <span class="ty">TreeNode</span>(<span class="num">2</span>);
+root.right = <span class="kw">new</span> <span class="ty">TreeNode</span>(<span class="num">3</span>);
+root.left.left  = <span class="kw">new</span> <span class="ty">TreeNode</span>(<span class="num">4</span>);
+root.left.right = <span class="kw">new</span> <span class="ty">TreeNode</span>(<span class="num">5</span>);</pre>
+          </div>
+          <div class="highlight-box">
+            <b style="color:var(--accent)">Key Terminology:</b><br>
+            Root: topmost node &nbsp;|&nbsp; Leaf: node with no children &nbsp;|&nbsp; Height: longest path root→leaf<br>
+            BST property: left &lt; node &lt; right (for all nodes)
+          </div>
+        </div>
+      </div>
+
+      <div id="tr-tr2" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">↩️</span>Inorder Traversal (Left → Root → Right)</h2>
+          <p>For a BST, inorder traversal gives elements in <b style="color:var(--green)">sorted order</b>.</p>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Inorder (Recursive)</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">void</span> <span class="fn">inorder</span>(<span class="ty">TreeNode</span> root) {
+    <span class="kw">if</span> (root == <span class="kw">null</span>) <span class="kw">return</span>; <span class="cm">// base case</span>
+    <span class="fn">inorder</span>(root.left);         <span class="cm">// visit left</span>
+    <span class="ty">System</span>.out.<span class="fn">print</span>(root.val + <span class="str">" "</span>); <span class="cm">// visit root</span>
+    <span class="fn">inorder</span>(root.right);        <span class="cm">// visit right</span>
+}</pre>
+          </div>
+          <div class="trace-box">
+            <b style="color:var(--accent)">Tree: 1(root), 2(left), 3(right), 4(ll), 5(lr)</b><br>
+            <div class="trace-step"><span class="ts-idx">call</span><span class="ts-arr">inorder(1) → go left</span></div>
+            <div class="trace-step"><span class="ts-idx">call</span><span class="ts-arr">inorder(2) → go left</span></div>
+            <div class="trace-step"><span class="ts-idx">call</span><span class="ts-arr">inorder(4) → null, print 4, null</span></div>
+            <div class="trace-step"><span class="ts-idx">back</span><span class="ts-arr">print 2, go right → inorder(5) → print 5</span></div>
+            <div class="trace-step"><span class="ts-idx">back</span><span class="ts-arr">print 1, go right → inorder(3) → print 3</span></div>
+            <div class="trace-step" style="color:var(--green)">Output: 4 2 5 1 3 ✓</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="tr-tr3" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">➡️</span>Preorder Traversal (Root → Left → Right)</h2>
+          <p>Root is processed first. Used to copy/clone a tree.</p>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Preorder (Recursive)</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">void</span> <span class="fn">preorder</span>(<span class="ty">TreeNode</span> root) {
+    <span class="kw">if</span> (root == <span class="kw">null</span>) <span class="kw">return</span>;
+    <span class="ty">System</span>.out.<span class="fn">print</span>(root.val + <span class="str">" "</span>); <span class="cm">// visit root FIRST</span>
+    <span class="fn">preorder</span>(root.left);
+    <span class="fn">preorder</span>(root.right);
+}
+<span class="cm">// Same tree → Output: 1 2 4 5 3</span></pre>
+          </div>
+          <div class="warn-box">
+            <b>Memory Hook:</b> Pre = Root comes <b>before</b> children. "Root first, then explore."
+          </div>
+        </div>
+      </div>
+
+      <div id="tr-tr4" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">⬅️</span>Postorder Traversal (Left → Right → Root)</h2>
+          <p>Root is processed last. Used to delete a tree or evaluate expression trees.</p>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Postorder (Recursive)</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">void</span> <span class="fn">postorder</span>(<span class="ty">TreeNode</span> root) {
+    <span class="kw">if</span> (root == <span class="kw">null</span>) <span class="kw">return</span>;
+    <span class="fn">postorder</span>(root.left);
+    <span class="fn">postorder</span>(root.right);
+    <span class="ty">System</span>.out.<span class="fn">print</span>(root.val + <span class="str">" "</span>); <span class="cm">// visit root LAST</span>
+}
+<span class="cm">// Same tree → Output: 4 5 2 3 1</span></pre>
+          </div>
+          <div class="highlight-box">
+            <b style="color:var(--accent)">All Three Traversals Summary:</b><br>
+            Tree: 1, left=2(children:4,5), right=3<br>
+            Inorder: 4 2 5 1 3 &nbsp;|&nbsp; Preorder: 1 2 4 5 3 &nbsp;|&nbsp; Postorder: 4 5 2 3 1
+          </div>
+        </div>
+      </div>
+
+      <div id="tr-tr5" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">📏</span>Height &amp; Count Nodes</h2>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Height of Binary Tree</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">int</span> <span class="fn">height</span>(<span class="ty">TreeNode</span> root) {
+    <span class="kw">if</span> (root == <span class="kw">null</span>) <span class="kw">return</span> <span class="num">0</span>; <span class="cm">// base: null has height 0</span>
+    <span class="kw">int</span> leftH  = <span class="fn">height</span>(root.left);
+    <span class="kw">int</span> rightH = <span class="fn">height</span>(root.right);
+    <span class="kw">return</span> <span class="num">1</span> + <span class="ty">Math</span>.<span class="fn">max</span>(leftH, rightH);
+} <span class="cm">// Time: O(n)</span></pre>
+          </div>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Count Total Nodes</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">int</span> <span class="fn">countNodes</span>(<span class="ty">TreeNode</span> root) {
+    <span class="kw">if</span> (root == <span class="kw">null</span>) <span class="kw">return</span> <span class="num">0</span>;
+    <span class="kw">return</span> <span class="num">1</span> + <span class="fn">countNodes</span>(root.left) + <span class="fn">countNodes</span>(root.right);
+} <span class="cm">// Time: O(n) | Space: O(h) — h = height</span></pre>
+          </div>
+          <div class="trace-box">
+            <b style="color:var(--accent)">Height Trace: same tree (root=1)</b><br>
+            <div class="trace-step"><span class="ts-idx">h(4)</span><span class="ts-arr">null,null → 1+max(0,0) = 1</span></div>
+            <div class="trace-step"><span class="ts-idx">h(5)</span><span class="ts-arr">null,null → 1</span></div>
+            <div class="trace-step"><span class="ts-idx">h(2)</span><span class="ts-arr">h(4)=1, h(5)=1 → 1+max(1,1) = 2</span></div>
+            <div class="trace-step"><span class="ts-idx">h(3)</span><span class="ts-arr">null,null → 1</span></div>
+            <div class="trace-step"><span class="ts-idx">h(1)</span><span class="ts-arr">h(2)=2, h(3)=1 → 1+max(2,1) = 3</span></div>
+            <div class="trace-step" style="color:var(--green)">Height = 3 ✓</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="tr-tr6" class="lesson-panel">
+        <div class="concept-block">
+          <h2><span class="icon">🔁</span>Same Tree &amp; BST Basics</h2>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — Check if Two Trees are Same</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="kw">boolean</span> <span class="fn">isSameTree</span>(<span class="ty">TreeNode</span> p, <span class="ty">TreeNode</span> q) {
+    <span class="kw">if</span> (p == <span class="kw">null</span> &amp;&amp; q == <span class="kw">null</span>) <span class="kw">return true</span>;  <span class="cm">// both null</span>
+    <span class="kw">if</span> (p == <span class="kw">null</span> || q == <span class="kw">null</span>) <span class="kw">return false</span>; <span class="cm">// one null</span>
+    <span class="kw">if</span> (p.val != q.val) <span class="kw">return false</span>;           <span class="cm">// values differ</span>
+    <span class="kw">return</span> <span class="fn">isSameTree</span>(p.left, q.left) &amp;&amp;
+           <span class="fn">isSameTree</span>(p.right, q.right);
+}</pre>
+          </div>
+          <div class="code-block">
+            <div class="code-header"><span class="code-lang">Java — BST Search &amp; Insert</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div>
+            <pre><span class="cm">// BST Search</span>
+<span class="kw">boolean</span> <span class="fn">searchBST</span>(<span class="ty">TreeNode</span> root, <span class="kw">int</span> key) {
+    <span class="kw">if</span> (root == <span class="kw">null</span>) <span class="kw">return false</span>;
+    <span class="kw">if</span> (root.val == key) <span class="kw">return true</span>;
+    <span class="kw">if</span> (key &lt; root.val) <span class="kw">return</span> <span class="fn">searchBST</span>(root.left, key);
+    <span class="kw">return</span> <span class="fn">searchBST</span>(root.right, key);
+} <span class="cm">// Time: O(h) — O(log n) for balanced BST</span>
+
+<span class="cm">// BST Insert</span>
+<span class="ty">TreeNode</span> <span class="fn">insertBST</span>(<span class="ty">TreeNode</span> root, <span class="kw">int</span> val) {
+    <span class="kw">if</span> (root == <span class="kw">null</span>) <span class="kw">return new</span> <span class="ty">TreeNode</span>(val);
+    <span class="kw">if</span> (val &lt; root.val) root.left = <span class="fn">insertBST</span>(root.left, val);
+    <span class="kw">else</span> root.right = <span class="fn">insertBST</span>(root.right, val);
+    <span class="kw">return</span> root;
+}</pre>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ========== QUIZ ========== -->
+<div id="tab-quiz" class="tab-content">
+  <div class="concept-block" style="margin-bottom:1.5rem">
+    <h2><span class="icon">🧠</span>MCQ Quiz — All Topics</h2>
+    <p style="font-size:0.85rem;color:var(--muted)">Click an option. Get instant feedback. Reset to try again.</p>
+    <div class="quiz-score">
+      <span>Score: <span id="score-display">0 / 0 correct</span></span>
+      <button class="btn btn-ghost" onclick="resetQuiz()" style="font-size:0.75rem;padding:5px 14px">↺ Reset Quiz</button>
+    </div>
+  </div>
+
+  <!-- ARRAYS MCQ -->
+  <div class="quiz-block">
+    <h3>📦 Arrays</h3>
+    <div class="quiz-q">Q1. What is the time complexity of Binary Search?</div>
+    <div class="quiz-options">
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">A</span> O(n)</div>
+      <div class="quiz-opt" onclick="answer(this,'correct')"><span class="opt-key">B</span> O(log n)</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">C</span> O(n²)</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">D</span> O(1)</div>
+    </div>
+    <div class="quiz-explain">✅ Binary Search halves the search space each step → O(log n). It requires a sorted array.</div>
+  </div>
+
+  <div class="quiz-block">
+    <h3>📦 Arrays</h3>
+    <div class="quiz-q">Q2. Sliding window of size K over array of size N gives how many windows?</div>
+    <div class="quiz-options">
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">A</span> N</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">B</span> K</div>
+      <div class="quiz-opt" onclick="answer(this,'correct')"><span class="opt-key">C</span> N - K + 1</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">D</span> N * K</div>
+    </div>
+    <div class="quiz-explain">✅ Windows start at index 0, 1, 2, ..., N-K. That's N-K+1 windows total.</div>
+  </div>
+
+  <div class="quiz-block">
+    <h3>📦 Arrays</h3>
+    <div class="quiz-q">Q3. In Bubble Sort, after each outer loop pass, where does the largest element end up?</div>
+    <div class="quiz-options">
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">A</span> At the beginning</div>
+      <div class="quiz-opt" onclick="answer(this,'correct')"><span class="opt-key">B</span> At its correct sorted position at the end</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">C</span> In the middle</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">D</span> Randomly placed</div>
+    </div>
+    <div class="quiz-explain">✅ Each pass "bubbles" the largest unsorted element to its final position at the end of the unsorted portion.</div>
+  </div>
+
+  <!-- STRINGS MCQ -->
+  <div class="quiz-block">
+    <h3>🔤 Strings</h3>
+    <div class="quiz-q">Q4. What does s.charAt(0) return for s = "Java"?</div>
+    <div class="quiz-options">
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">A</span> "J"</div>
+      <div class="quiz-opt" onclick="answer(this,'correct')"><span class="opt-key">B</span> 'J' (char)</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">C</span> 74 (int)</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">D</span> Compilation error</div>
+    </div>
+    <div class="quiz-explain">✅ charAt() returns a char primitive, not a String. 'J' is the first character.</div>
+  </div>
+
+  <div class="quiz-block">
+    <h3>🔤 Strings</h3>
+    <div class="quiz-q">Q5. Which method checks if two strings have the same character frequencies?</div>
+    <div class="quiz-options">
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">A</span> s1.equals(s2)</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">B</span> s1.compareTo(s2)</div>
+      <div class="quiz-opt" onclick="answer(this,'correct')"><span class="opt-key">C</span> Anagram check using frequency array</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">D</span> s1.contains(s2)</div>
+    </div>
+    <div class="quiz-explain">✅ equals() checks exact match. Anagram check: increment freq for s1 chars, decrement for s2 chars, all should be 0.</div>
+  </div>
+
+  <!-- LINKED LIST MCQ -->
+  <div class="quiz-block">
+    <h3>🔗 Linked List</h3>
+    <div class="quiz-q">Q6. Inserting at the beginning of a Singly Linked List takes:</div>
+    <div class="quiz-options">
+      <div class="quiz-opt" onclick="answer(this,'correct')"><span class="opt-key">A</span> O(1)</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">B</span> O(n)</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">C</span> O(log n)</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">D</span> O(n²)</div>
+    </div>
+    <div class="quiz-explain">✅ Just set newNode.next = head and head = newNode. No traversal needed. O(1).</div>
+  </div>
+
+  <div class="quiz-block">
+    <h3>🔗 Linked List</h3>
+    <div class="quiz-q">Q7. In a Circular Linked List, what does the last node's next point to?</div>
+    <div class="quiz-options">
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">A</span> null</div>
+      <div class="quiz-opt" onclick="answer(this,'correct')"><span class="opt-key">B</span> The head node</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">C</span> Itself</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">D</span> The second node</div>
+    </div>
+    <div class="quiz-explain">✅ In a circular LL, the last node's next wraps back to head, forming a circle.</div>
+  </div>
+
+  <div class="quiz-block">
+    <h3>🔗 Linked List</h3>
+    <div class="quiz-q">Q8. A Doubly Linked List node has how many pointer fields?</div>
+    <div class="quiz-options">
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">A</span> 1 (next only)</div>
+      <div class="quiz-opt" onclick="answer(this,'correct')"><span class="opt-key">B</span> 2 (next and prev)</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">C</span> 3</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">D</span> 0</div>
+    </div>
+    <div class="quiz-explain">✅ DLL nodes have both next (forward) and prev (backward) pointers, enabling bi-directional traversal.</div>
+  </div>
+
+  <!-- STACK MCQ -->
+  <div class="quiz-block">
+    <h3>📚 Stack &amp; Queue</h3>
+    <div class="quiz-q">Q9. Stack follows which principle?</div>
+    <div class="quiz-options">
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">A</span> FIFO — First In, First Out</div>
+      <div class="quiz-opt" onclick="answer(this,'correct')"><span class="opt-key">B</span> LIFO — Last In, First Out</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">C</span> Random access</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">D</span> Priority-based</div>
+    </div>
+    <div class="quiz-explain">✅ Stack = LIFO. The last element pushed is the first to be popped. Like a stack of plates.</div>
+  </div>
+
+  <div class="quiz-block">
+    <h3>📚 Stack &amp; Queue</h3>
+    <div class="quiz-q">Q10. For Valid Parentheses: input = "([)]". Output?</div>
+    <div class="quiz-options">
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">A</span> true</div>
+      <div class="quiz-opt" onclick="answer(this,'correct')"><span class="opt-key">B</span> false</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">C</span> Depends on length</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">D</span> Throws exception</div>
+    </div>
+    <div class="quiz-explain">✅ "([)]" is invalid. Stack after '([': sees ')' — top is '[', mismatch! Returns false.</div>
+  </div>
+
+  <div class="quiz-block">
+    <h3>📚 Stack &amp; Queue</h3>
+    <div class="quiz-q">Q11. Infix "a+b*c" in Postfix is:</div>
+    <div class="quiz-options">
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">A</span> ab+c*</div>
+      <div class="quiz-opt" onclick="answer(this,'correct')"><span class="opt-key">B</span> abc*+</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">C</span> a+bc*</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">D</span> *+abc</div>
+    </div>
+    <div class="quiz-explain">✅ * has higher precedence than +. So b*c is evaluated first → bc*. Then a+result → abc*+.</div>
+  </div>
+
+  <!-- TREE MCQ -->
+  <div class="quiz-block">
+    <h3>🌳 Trees</h3>
+    <div class="quiz-q">Q12. For Inorder traversal, the order is:</div>
+    <div class="quiz-options">
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">A</span> Root → Left → Right</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">B</span> Left → Right → Root</div>
+      <div class="quiz-opt" onclick="answer(this,'correct')"><span class="opt-key">C</span> Left → Root → Right</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">D</span> Right → Root → Left</div>
+    </div>
+    <div class="quiz-explain">✅ Inorder = Left → Root → Right. For a BST, this gives elements in sorted ascending order.</div>
+  </div>
+
+  <div class="quiz-block">
+    <h3>🌳 Trees</h3>
+    <div class="quiz-q">Q13. Height of a tree with only 1 node (root) is:</div>
+    <div class="quiz-options">
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">A</span> 0</div>
+      <div class="quiz-opt" onclick="answer(this,'correct')"><span class="opt-key">B</span> 1</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">C</span> 2</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">D</span> Undefined</div>
+    </div>
+    <div class="quiz-explain">✅ By convention (as coded), a single node returns height 1. Null returns 0.</div>
+  </div>
+
+  <div class="quiz-block">
+    <h3>🌳 Trees</h3>
+    <div class="quiz-q">Q14. In a BST, where is the minimum value always found?</div>
+    <div class="quiz-options">
+      <div class="quiz-opt" onclick="answer(this,'correct')"><span class="opt-key">A</span> Leftmost node</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">B</span> Rightmost node</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">C</span> Root</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">D</span> Any leaf node</div>
+    </div>
+    <div class="quiz-explain">✅ BST property: all left subtree values &lt; root. So the minimum is always at the leftmost node.</div>
+  </div>
+
+  <div class="quiz-block">
+    <h3>🌳 Trees</h3>
+    <div class="quiz-q">Q15. Postorder traversal is used for:</div>
+    <div class="quiz-options">
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">A</span> Copying a tree</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">B</span> Level-order printing</div>
+      <div class="quiz-opt" onclick="answer(this,'correct')"><span class="opt-key">C</span> Deleting a tree / evaluating expression trees</div>
+      <div class="quiz-opt" onclick="answer(this,'wrong')"><span class="opt-key">D</span> Sorting BST elements</div>
+    </div>
+    <div class="quiz-explain">✅ Postorder processes children before root — perfect for deletion (free children before parent) and postfix expression evaluation.</div>
+  </div>
+</div>
+
+<!-- ========== CHEATSHEET ========== -->
+<div id="tab-cheatsheet" class="tab-content">
+  <div class="concept-block" style="margin-bottom:1.5rem">
+    <h2><span class="icon">📋</span>Quick Reference Cheatsheet</h2>
+    <p style="font-size:0.85rem;color:var(--muted)">All 5 topics at a glance — print this before entering the exam hall.</p>
+  </div>
+
+  <div class="cheat-grid">
+    <div class="cheat-card">
+      <h4>⏱ Time Complexities</h4>
+      <div class="cheat-row"><span>Linear Search</span><span>O(n) / O(1)</span></div>
+      <div class="cheat-row"><span>Binary Search</span><span>O(log n) / O(1)</span></div>
+      <div class="cheat-row"><span>Bubble / Selection Sort</span><span>O(n²) / O(1)</span></div>
+      <div class="cheat-row"><span>Sliding Window (fixed K)</span><span>O(n) / O(1)</span></div>
+      <div class="cheat-row"><span>LL Insert at Head</span><span>O(1)</span></div>
+      <div class="cheat-row"><span>LL Insert at Tail</span><span>O(n)</span></div>
+      <div class="cheat-row"><span>Stack Push/Pop/Peek</span><span>O(1)</span></div>
+      <div class="cheat-row"><span>Queue Enqueue/Dequeue</span><span>O(1)</span></div>
+      <div class="cheat-row"><span>Tree Traversals</span><span>O(n) / O(h)</span></div>
+      <div class="cheat-row"><span>BST Search/Insert</span><span>O(h) = O(log n)</span></div>
+    </div>
+    <div class="cheat-card">
+      <h4>🎯 Pattern Recognition</h4>
+      <div class="cheat-row"><span>Fixed subarray/window</span><span>Sliding Window</span></div>
+      <div class="cheat-row"><span>Sorted array search</span><span>Binary Search</span></div>
+      <div class="cheat-row"><span>Pair finding in sorted arr</span><span>Two Pointers</span></div>
+      <div class="cheat-row"><span>Brackets matching</span><span>Stack</span></div>
+      <div class="cheat-row"><span>Next greater/smaller</span><span>Monotonic Stack</span></div>
+      <div class="cheat-row"><span>Infix → Postfix</span><span>Stack + Precedence</span></div>
+      <div class="cheat-row"><span>BFS (level order)</span><span>Queue</span></div>
+      <div class="cheat-row"><span>Tree recursion</span><span>Base: null → return</span></div>
+      <div class="cheat-row"><span>BST sorted output</span><span>Inorder traversal</span></div>
+      <div class="cheat-row"><span>Delete tree</span><span>Postorder traversal</span></div>
+    </div>
+    <div class="cheat-card">
+      <h4>🔗 Linked List Tricks</h4>
+      <div class="cheat-row"><span>Insert at head</span><span>O(1) — update head</span></div>
+      <div class="cheat-row"><span>Insert at tail</span><span>O(n) — traverse to end</span></div>
+      <div class="cheat-row"><span>Delete head</span><span>head = head.next</span></div>
+      <div class="cheat-row"><span>Delete tail</span><span>curr.next.next == null</span></div>
+      <div class="cheat-row"><span>Count nodes</span><span>Loop until null</span></div>
+      <div class="cheat-row"><span>Circular traverse</span><span>do-while loop</span></div>
+      <div class="cheat-row"><span>DLL delete</span><span>Update prev &amp; next</span></div>
+    </div>
+    <div class="cheat-card">
+      <h4>🌳 Tree Traversal Order</h4>
+      <div class="cheat-row"><span>Inorder (L→N→R)</span><span>BST → sorted</span></div>
+      <div class="cheat-row"><span>Preorder (N→L→R)</span><span>Clone tree</span></div>
+      <div class="cheat-row"><span>Postorder (L→R→N)</span><span>Delete tree</span></div>
+      <div class="cheat-row"><span>Base case always</span><span>if (root==null) return</span></div>
+      <div class="cheat-row"><span>Height formula</span><span>1 + max(L, R)</span></div>
+      <div class="cheat-row"><span>Count formula</span><span>1 + count(L) + count(R)</span></div>
+      <div class="cheat-row"><span>Same tree</span><span>Recursive val check</span></div>
+    </div>
+    <div class="cheat-card">
+      <h4>📦 Array Quick Ops</h4>
+      <div class="cheat-row"><span>Reverse array</span><span>Two pointer swap</span></div>
+      <div class="cheat-row"><span>Palindrome check</span><span>arr[i] == arr[n-1-i]</span></div>
+      <div class="cheat-row"><span>Max in window K</span><span>Sliding + track max</span></div>
+      <div class="cheat-row"><span>Move zeroes</span><span>Partition pointer j</span></div>
+      <div class="cheat-row"><span>Remove duplicates</span><span>Two pointer j</span></div>
+      <div class="cheat-row"><span>Two Sum (sorted)</span><span>left++, right--</span></div>
+    </div>
+    <div class="cheat-card">
+      <h4>🏁 Exam Day Tips</h4>
+      <div class="cheat-row"><span>Always check null</span><span>Before .next or .data</span></div>
+      <div class="cheat-row"><span>Write base cases first</span><span>Tree recursion key</span></div>
+      <div class="cheat-row"><span>Dry run on paper</span><span>Before typing code</span></div>
+      <div class="cheat-row"><span>State complexity</span><span>// Time: O(?) Space: O(?)</span></div>
+      <div class="cheat-row"><span>Use Scanner</span><span>Read input properly</span></div>
+      <div class="cheat-row"><span>Edge: empty input</span><span>n=0, null, empty string</span></div>
+    </div>
+  </div>
+
+  <div style="margin-top:1.5rem" class="concept-block">
+    <h2><span class="icon">📌</span>Important Notes from Syllabus</h2>
+    <div class="pattern-grid">
+      <div class="pattern-card"><h4>Focus on traversal order</h4><p>Memorize In/Pre/Post order. Know which gives sorted output (Inorder in BST).</p></div>
+      <div class="pattern-card"><h4>Dry run before coding</h4><p>Always trace through an example manually before writing any code.</p></div>
+      <div class="pattern-card"><h4>Practice recursion base case</h4><p>Every recursive tree function starts with: if (root == null) return 0/false/null.</p></div>
+      <div class="pattern-card"><h4>Understand node visiting sequence</h4><p>Draw the tree and number each step of the traversal on paper.</p></div>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>
